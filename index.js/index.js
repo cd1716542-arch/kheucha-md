@@ -3,11 +3,10 @@ const { Boom } = require('@hapi/boom');
 const fs = require('fs');
 const path = require('path');
 const pino = require('pino');
-const settings = require('./config');
 
 async function startBot() {
     const pairingCode = process.env.PAIRING_CODE === 'true';
-    const phoneNumber = process.env.PHONE_NUMBER;221754417422
+    const phoneNumber = process.env.PHONE_NUMBER;
     const sessionPath = path.join(__dirname, 'session');
     if (!fs.existsSync(sessionPath)) fs.mkdirSync(sessionPath, { recursive: true });
 
@@ -61,7 +60,7 @@ async function startBot() {
         }
 
         if (command === '.owner') {
-            await sock.sendMessage(from, { text: '👑 Owner: ' + (settings.ownerNumber || '221...') });
+            await sock.sendMessage(from, { text: '👑 Owner: KHEUCHA'
         }
     });
 }
