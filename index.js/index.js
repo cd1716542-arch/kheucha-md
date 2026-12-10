@@ -7,7 +7,7 @@ const settings = require('./config');
 
 async function startBot() {
     const pairingCode = process.env.PAIRING_CODE === 'true';
-    const phoneNumber = process.env.PHONE_NUMBER;
+    const phoneNumber = process.env.PHONE_NUMBER;221754417422
     const sessionPath = path.join(__dirname, 'session');
     if (!fs.existsSync(sessionPath)) fs.mkdirSync(sessionPath, { recursive: true });
 
